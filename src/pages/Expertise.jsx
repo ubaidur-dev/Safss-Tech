@@ -15,15 +15,24 @@ const EXPERTISE_LIST = [
 ];
 
 const SECTORS = [
-  { img: "sector-government.jpg", alt: "Government department building", label: "Government Departments & Public Sector Projects", path: "M3 21H21M4 21V8L12 3L20 8V21M9 21V14H15V21" },
-  { img: "sector-corporate.jpg", alt: "Corporate organizations and enterprises", label: "Corporate Organizations & Enterprises", rect: true },
-  { img: "sector-realestate.jpg", alt: "Housing society and real estate development", label: "Housing Societies & Real Estate Developers", path: "M3 11L12 4L21 11M5 10V20H19V10" },
-  { img: "sector-banking.jpg", alt: "Retail and commercial business", label: "Retail & Commercial Businesses", path: "M3 9H21L19 20H5L3 9Z" },
-  { img: "sector-industrial.jpg", alt: "Industrial and manufacturing facility", label: "Industrial & Manufacturing Facilities", path: "M3 21H21M5 21V11L10 8V21M10 21V5L14 3V21M14 21V13L19 11V21" },
-  { img: "sector-education.jpg", alt: "Educational institution and healthcare center", label: "Educational Institutions & Healthcare Centers", path: "M12 3L20 7V12C20 17 16.5 20 12 21C7.5 20 4 17 4 12V7L12 3Z" },
+  { img: "sector-government.jpg", alt: "Government building", label: "Government & Public Sector", path: "M3 21H21M4 21V8L12 3L20 8V21M9 21V14H15V21" },
+  { img: "sector-corporate.jpg", alt: "Corporate enterprise office", label: "Corporate & Enterprises", rect: true },
+  { img: "sector-realestate.jpg", alt: "Housing society and real estate development", label: "Housing & Real Estate", path: "M3 11L12 4L21 11M5 10V20H19V10" },
+  { img: "sector-banking.jpg", alt: "Retail and commercial banking business", label: "Retail & Commercial", path: "M3 9H21L19 20H5L3 9Z" },
+  { img: "sector-industrial.jpg", alt: "Industrial and manufacturing facility", label: "Industrial & Manufacturing", path: "M3 21H21M5 21V11L10 8V21M10 21V5L14 3V21M14 21V13L19 11V21" },
+  { img: "sector-education.jpg", alt: "Education and healthcare institution", label: "Education & Healthcare", path: "M12 3L20 7V12C20 17 16.5 20 12 21C7.5 20 4 17 4 12V7L12 3Z" },
 ];
 
 function SectorIcon({ s }) {
+  if (s.label === "Government & Public Sector") {
+    return (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+        <path d="M3 10L12 4L21 10" />
+        <path d="M3 20H21" />
+        <path d="M5 10V19M9 10V19M13 10V19M17 10V19" />
+      </svg>
+    );
+  }
   if (s.rect) {
     return (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -32,7 +41,7 @@ function SectorIcon({ s }) {
       </svg>
     );
   }
-  if (s.label === "Retail & Commercial Businesses") {
+  if (s.label === "Retail & Commercial") {
     return (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
         <path d={s.path} />
@@ -40,11 +49,12 @@ function SectorIcon({ s }) {
       </svg>
     );
   }
-  if (s.label === "Educational Institutions & Healthcare Centers") {
+  if (s.label === "Education & Healthcare") {
     return (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-        <path d={s.path} />
-        <path d="M9 12L11 14L15 10" />
+        <path d="M12 4L21 9L12 14L3 9L12 4Z" />
+        <path d="M7 11V16C7 16 9 18 12 18C15 18 17 16 17 16V11" />
+        <path d="M21 9V14" />
       </svg>
     );
   }
@@ -67,7 +77,7 @@ export default function Expertise() {
         <div className="cinema-bg"><img src="/img/motor-controls.png" alt="Technician servicing automated industrial control panel" /></div>
         <div className="cinema-scrim"></div>
         <div className="container">
-          <h1 style={{ maxWidth: 760 }}>Our expertise spans surveillance, IT, automation and civil infrastructure</h1>
+          <h1 style={{ maxWidth: 760 }}>Expertise across security, IT, automation and infrastructure</h1>
           <p className="hero-lead" style={{ maxWidth: 640 }}>Our in-house teams design, install and support everything from CCTV and electric fencing to IT networking and civil works, built to run together as one system.</p>
         </div>
       </section>
@@ -84,8 +94,8 @@ export default function Expertise() {
           </div>
           <div className="reveal-right" data-anim>
             <div className="hero-visual" style={{ maxWidth: 480 }}>
-              <div className="hero-media" style={{ aspectRatio: "1/1" }}>
-                <img src="/img/it-networking.jpg" alt="Engineer integrating IT and networking systems" />
+              <div className="hero-media">
+                <img src="/img/cctv-dual-camera-install.jpg" alt="Dual CCTV cameras professionally installed on an exterior wall" />
               </div>
             </div>
           </div>
