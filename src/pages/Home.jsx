@@ -14,6 +14,15 @@ const SECTORS = [
 ];
 
 function SectorIcon({ s }) {
+  if (s.label === "Government & Public Sector") {
+    return (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+        <path d="M3 10L12 4L21 10" />
+        <path d="M3 20H21" />
+        <path d="M5 10V19M9 10V19M13 10V19M17 10V19" />
+      </svg>
+    );
+  }
   if (s.rect) {
     return (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -33,8 +42,9 @@ function SectorIcon({ s }) {
   if (s.label === "Education & Healthcare") {
     return (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-        <path d={s.path} />
-        <path d="M9 12L11 14L15 10" />
+        <path d="M12 4L21 9L12 14L3 9L12 4Z" />
+        <path d="M7 11V16C7 16 9 18 12 18C15 18 17 16 17 16V11" />
+        <path d="M21 9V14" />
       </svg>
     );
   }
@@ -95,26 +105,17 @@ export default function Home() {
       <div className="strip">
         <div className="marquee">
           <div className="marquee-track">
-            <span>GOVERNMENT &amp; PUBLIC SECTOR</span>
-            <span>CORPORATE ENTERPRISES</span>
-            <span>HOUSING SOCIETIES &amp; REAL ESTATE</span>
-            <span>RETAIL &amp; COMMERCIAL</span>
-            <span>INDUSTRIAL &amp; MANUFACTURING</span>
-            <span>EDUCATION &amp; HEALTHCARE</span>
-            <span>GOVERNMENT &amp; PUBLIC SECTOR</span>
-            <span>CORPORATE ENTERPRISES</span>
-            <span>HOUSING SOCIETIES &amp; REAL ESTATE</span>
-            <span>RETAIL &amp; COMMERCIAL</span>
-            <span>INDUSTRIAL &amp; MANUFACTURING</span>
-            <span>EDUCATION &amp; HEALTHCARE</span>
+            {[...SECTORS, ...SECTORS].map((s, i) => (
+              <span key={`${s.label}-${i}`}>{s.label.toUpperCase()}</span>
+            ))}
           </div>
         </div>
       </div>
 
       <section>
         <div className="container">
-          <div className="section-head center reveal" data-anim>
-            <h2>Elevate your business value through technology, automation &amp; security</h2>
+          <div className="section-head center reveal" data-anim style={{ maxWidth: 900 }}>
+            <h2>Every system your business depends on, under one roof</h2>
             <p>From advanced surveillance and IT networking to electric fencing, drone technology, vehicle tracking and full-scale construction, one partner for every system.</p>
           </div>
 
