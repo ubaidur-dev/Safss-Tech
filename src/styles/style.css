@@ -1,9 +1,3 @@
-/* ============================================================
-   SAFSS TECH — Design tokens (matches live brand: white ground,
-   signature blue #046bd2 + deep navy-teal #0a5078 from the logo)
-   Layout idea: clean light "security console" canvas, glass nav,
-   photography-led cards on a 12-col rail.
-   ============================================================ */
 :root{
   --bg:            #ffffff;
   --bg-soft:       #f6f9fc;
@@ -77,7 +71,6 @@ img{max-width:100%; display:block;}
 .eyebrow::before{content:''; width:6px; height:6px; border-radius:50%; background:var(--accent); box-shadow:0 0 10px rgba(var(--accent-rgb),.6); animation:pulse-dot 1.8s ease-in-out infinite;}
 @keyframes pulse-dot{0%,100%{opacity:1;}50%{opacity:.35;}}
 
-/* ---------- buttons ---------- */
 .btn{
   position:relative; display:inline-flex; align-items:center; gap:10px;
   font-family:var(--font-body); font-weight:700; font-size:.95rem;
@@ -99,7 +92,6 @@ img{max-width:100%; display:block;}
 .btn svg.icon-whatsapp, .btn svg.icon-call{width:22px; height:22px;}
 .btn:hover svg.icon-whatsapp, .btn:hover svg.icon-call{transform:none;}
 
-/* ---------- nav ---------- */
 .topbar{
   position:relative; background:linear-gradient(90deg,var(--accent-2) 0%,#063c5c 100%);
   font-family:var(--font-body); font-weight:500; font-size:.82rem; color:rgba(255,255,255,.9);
@@ -179,11 +171,9 @@ footer .brand small{font-size:.66rem;}
   .brand-mark{height:97px;}
 }
 
-/* ---------- generic two-column grid (about/expertise sections) ---------- */
 .hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:50px; align-items:center;}
 @media (max-width:980px){.hero-grid{grid-template-columns:1fr;}}
 
-/* ---------- cinematic banner (hero + page-hero share this) ---------- */
 .cinema-bg{position:absolute; inset:0; z-index:-2; overflow:hidden;}
 .cinema-bg img{width:100%; height:100%; object-fit:cover;}
 .cinema-scrim{
@@ -193,7 +183,6 @@ footer .brand small{font-size:.66rem;}
     linear-gradient(0deg, rgba(5,13,22,.55) 0%, rgba(5,13,22,0) 32%);
 }
 
-/* ---------- hero (home) ---------- */
 .hero{position:relative; padding:48px 0; overflow:hidden; isolation:isolate; min-height:86vh; display:flex; align-items:center; color:#fff;}
 #hero-canvas{position:absolute; inset:0; z-index:-1; width:100%; height:100%; opacity:.5; mix-blend-mode:screen;}
 .hero .eyebrow{background:rgba(255,255,255,.12); border-color:rgba(255,255,255,.28); color:#fff;}
@@ -240,7 +229,6 @@ footer .brand small{font-size:.66rem;}
   background:linear-gradient(180deg, rgba(10,80,120,0) 45%, rgba(8,20,32,.55) 100%);
 }
 
-/* ---------- sections ---------- */
 section{padding:100px 0;}
 .section-head{max-width:680px; margin:0 0 56px;}
 .section-head.center{margin:0 auto 56px; text-align:center;}
@@ -256,7 +244,6 @@ section{padding:100px 0;}
 }
 .marquee-track span::before{content:'◆'; color:var(--accent); font-size:.6rem;}
 
-/* ---------- cards / grids ---------- */
 .grid{display:grid; gap:22px;}
 .grid-3{grid-template-columns:repeat(3,1fr);}
 .grid-2{grid-template-columns:repeat(2,1fr);}
@@ -295,7 +282,6 @@ section{padding:100px 0;}
 .card-media img{width:100%; height:100%; object-fit:cover; transition:transform .6s cubic-bezier(.2,.8,.2,1);}
 .card:hover .card-media img{transform:scale(1.07);}
 
-/* ---------- CTA band ---------- */
 .cta-band{
   position:relative; border-radius:28px; padding:64px 48px; text-align:center;
   background:linear-gradient(135deg,var(--accent),var(--accent-2));
@@ -319,7 +305,6 @@ section{padding:100px 0;}
 .cta-band .btn-ghost:hover{background:rgba(255,255,255,.18); color:#fff; border-color:#fff;}
 .cta-band-full{border-radius:0; box-shadow:none; padding:80px 24px; margin-bottom:-1px;}
 
-/* ---------- footer ---------- */
 footer{background:#0b1b29; border-top:1px solid var(--border); padding:72px 0 0; margin-top:0; color:#c7d4e0;}
 footer .brand small{color:#7fb3e0;}
 footer h3,footer h4{color:#fff;}
@@ -358,7 +343,6 @@ footer h3,footer h4{color:#fff;}
 .back-top:hover{background:var(--accent); border-color:var(--accent);}
 .back-top svg{width:16px; height:16px;}
 
-/* ---------- reveal animation (varied entrances) ---------- */
 .reveal{opacity:1; transform:none;}
 .reveal[data-anim]{opacity:0; transform:translateY(26px); transition:opacity .7s cubic-bezier(.2,.8,.2,1), transform .7s cubic-bezier(.2,.8,.2,1);}
 .reveal[data-anim].in{opacity:1; transform:none;}
@@ -381,12 +365,10 @@ footer h3,footer h4{color:#fff;}
 
 .stagger > *{transition-delay:calc(var(--i) * 70ms);}
 
-/* ---------- trust / credential strip ---------- */
 .trust-list{display:flex; flex-wrap:wrap; gap:12px 26px; margin-top:30px; padding-top:26px; border-top:1px solid var(--border);}
 .trust-list li{display:flex; align-items:center; gap:8px; font-size:.86rem; font-weight:700; color:var(--text-dim);}
 .trust-list svg{width:17px; height:17px; color:var(--accent); flex-shrink:0;}
 
-/* ---------- page hero (sub pages, cinematic banner) ---------- */
 .page-hero{
   position:relative; overflow:hidden; isolation:isolate; color:#fff;
   min-height:320px; display:flex; align-items:center; padding:40px 0;
@@ -398,7 +380,6 @@ footer h3,footer h4{color:#fff;}
 .breadcrumb a:hover{color:#5fd8ff;}
 @media (max-width:700px){.page-hero{padding:32px 0; min-height:260px;}}
 
-/* ---------- misc ---------- */
 .divider-line{height:1px; background:linear-gradient(90deg,transparent,var(--border-bright),transparent); margin:60px 0;}
 .pill-row{display:flex; gap:10px; flex-wrap:wrap;}
 .pill{
@@ -524,7 +505,6 @@ footer h3,footer h4{color:#fff;}
 .team-card p a{color:var(--text-dim); font-weight:600; font-size:1.08rem; transition:color .25s;}
 .team-card p a:hover{color:var(--accent);}
 
-/* ---------- about page media block ---------- */
 .about-portrait{position:relative; width:100%;}
 .about-portrait .about-media{aspect-ratio:5/4; border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow-md); border:1px solid var(--border);}
 .about-portrait .about-media img{width:100%; height:100%; object-fit:cover;}
