@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
+import WhatsAppFloat from "./WhatsAppFloat";
 import useScrollReveal from "../hooks/useScrollReveal";
 import useCounters from "../hooks/useCounters";
 
@@ -19,6 +20,7 @@ export default function Layout() {
       <Navbar />
       <Outlet />
       <Footer />
+      <WhatsAppFloat />
     </>
   );
 }
