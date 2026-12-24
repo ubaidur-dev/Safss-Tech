@@ -33,6 +33,7 @@ export default function Footer() {
               <li><Link to="/about">About Us</Link></li>
               <li><Link to="/services">Services</Link></li>
               <li><Link to="/expertise">Expertise</Link></li>
+              <li><Link to="/brand-partners">Partners</Link></li>
               <li><Link to="/contact">Contact Us</Link></li>
             </ul>
           </div>
@@ -41,7 +42,7 @@ export default function Footer() {
             <ul className="footer-contact">
               <li><a href="tel:+923362219184"><CallIcon className="" />+92 336 221 9184</a></li>
               <li><a href="mailto:info@safsstech.com"><MailIcon />info@safsstech.com</a></li>
-              <li><span style={{ color: "#9fb2c4", fontSize: ".92rem" }}><PinIcon />PECHS, Karachi, Pakistan</span></li>
+              <li><span className="footer-address" style={{ color: "#9fb2c4", fontSize: ".92rem" }}><PinIcon />Office 4, Society Apartments Building, Off Kashmir Road, PECHS Block 2, Karachi, Pakistan</span></li>
             </ul>
           </div>
         </div>
