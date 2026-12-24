@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { WhatsAppIcon } from "./icons";
 
-const WA_LINK = "https://wa.me/923362219184";
+export const WA_LINK = "https://wa.me/923362219184";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -52,6 +52,7 @@ export default function Navbar() {
             <NavLink to="/about" className={navLinkClass}>About</NavLink>
             <NavLink to="/services" className={navLinkClass}>Services</NavLink>
             <NavLink to="/expertise" className={navLinkClass}>Expertise</NavLink>
+            <NavLink to="/brand-partners" className={navLinkClass}>Partners</NavLink>
             <NavLink to="/contact" className={navLinkClass}>Contact</NavLink>
           </nav>
           <div className="nav-cta">
@@ -85,14 +86,8 @@ export default function Navbar() {
         <NavLink to="/about" className={navLinkClass} onClick={closeMenu}>About</NavLink>
         <NavLink to="/services" className={navLinkClass} onClick={closeMenu}>Services</NavLink>
         <NavLink to="/expertise" className={navLinkClass} onClick={closeMenu}>Expertise</NavLink>
+        <NavLink to="/brand-partners" className={navLinkClass} onClick={closeMenu}>Partners</NavLink>
         <NavLink to="/contact" className={navLinkClass} onClick={closeMenu}>Contact</NavLink>
-        <div className="mobile-menu-ctas">
-          <Link to="/contact" className="btn btn-ghost" onClick={closeMenu}>Get In Touch</Link>
-          <a href={WA_LINK} className="btn btn-primary" onClick={closeMenu}>
-            <WhatsAppIcon />
-            WhatsApp Us
-          </a>
-        </div>
       </div>
     </>
   );
