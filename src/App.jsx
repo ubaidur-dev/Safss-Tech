@@ -4,6 +4,7 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Services from "./pages/Services";
 import Expertise from "./pages/Expertise";
+import BrandPartners from "./pages/BrandPartners";
 import Contact from "./pages/Contact";
 
 export default function App() {
@@ -14,6 +15,7 @@ export default function App() {
         <Route path="/about" element={<About />} />
         <Route path="/services" element={<Services />} />
         <Route path="/expertise" element={<Expertise />} />
+        <Route path="/brand-partners" element={<BrandPartners />} />
         <Route path="/contact" element={<Contact />} />
       </Route>
     </Routes>
