@@ -6,6 +6,34 @@ export function WhatsAppIcon({ className = "icon-whatsapp" }) {
   );
 }
 
+export function WhatsAppColorIcon({ className }) {
+  return (
+    <svg viewBox="0 0 48 48" className={className}>
+      <circle cx="24" cy="24" r="24" fill="#25D366" />
+      <g transform="translate(12,12)">
+        <path fill="#fff" d="M19.05 4.91A9.82 9.82 0 0012.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 004.78 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.13-2.9-7.02zM12.04 20.1a8.2 8.2 0 01-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 01-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 015.82 2.42 8.17 8.17 0 012.41 5.83c0 4.55-3.7 8.25-8.24 8.25zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.4-.12-.56.13s-.64.8-.78.97-.29.19-.54.06a6.73 6.73 0 01-1.98-1.22 7.4 7.4 0 01-1.36-1.7c-.14-.25 0-.38.11-.5.11-.11.25-.29.37-.43a1.7 1.7 0 00.25-.42.47.47 0 000-.44c-.07-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 00-.67.31 2.8 2.8 0 00-.87 2.08c0 1.22.89 2.4 1.01 2.57.12.16 1.76 2.69 4.26 3.77.6.26 1.06.41 1.42.53a3.4 3.4 0 001.57.1c.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.47-.28z" />
+      </g>
+    </svg>
+  );
+}
+
+export function CallColorIcon({ className }) {
+  return (
+    <svg viewBox="0 0 48 48" className={className}>
+      <circle cx="24" cy="24" r="24" fill="url(#callGradient)" />
+      <defs>
+        <linearGradient id="callGradient" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stopColor="#046bd2" />
+          <stop offset="1" stopColor="#0a5078" />
+        </linearGradient>
+      </defs>
+      <g transform="translate(12,12)">
+        <path fill="#fff" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+      </g>
+    </svg>
+  );
+}
+
 export function ArrowIcon() {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
