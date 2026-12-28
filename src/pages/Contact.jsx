@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import CtaBand from "../components/CtaBand";
 import { ArrowIcon, CallIcon, WhatsAppIcon, MailIcon } from "../components/icons";
 import usePageMeta from "../hooks/usePageMeta";
+import { BRAND_LOGOS } from "../data/brandLogos";
 
 export default function Contact() {
   usePageMeta(
@@ -31,6 +32,16 @@ export default function Contact() {
           <p className="hero-lead" style={{ maxWidth: 640 }}>Reach out to our Karachi team to discuss security, automation, IT networking or infrastructure requirements for your business, anywhere in Pakistan.</p>
         </div>
       </section>
+
+      <div className="strip">
+        <div className="marquee">
+          <div className="marquee-track logo-marquee-track">
+            {BRAND_LOGOS.concat(BRAND_LOGOS).map((b, i) => (
+              <img key={`${b.slug}-${i}`} src={`/img/brands/${b.slug}.${b.svg ? "svg" : "png"}`} alt={`${b.name} logo`} loading="lazy" />
+            ))}
+          </div>
+        </div>
+      </div>
 
       <section>
         <div className="container contact-grid">
@@ -103,7 +114,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4>Location</h4>
-                  <span>PECHS, Karachi, Pakistan</span>
+                  <span>Office 4, Meezanine Floor, Society Apartments Building, Off Kashmir Road, PECHS Block 2, Karachi, 75400, Pakistan</span>
                 </div>
               </div>
             </div>
@@ -125,7 +136,7 @@ export default function Contact() {
                   <img src="/img/team-female.jpg" alt="Sam Awan" />
                 </div>
                 <div style={{ flex: 1 }}>
-                  <h4 style={{ fontSize: "1.08rem" }}>Sam Awan</h4>
+                 <h4 style={{ fontSize: "1.08rem" }}>Sam Awan</h4>
                   <span style={{ fontFamily: "var(--font-body)", fontWeight: 500, fontSize: ".8rem", letterSpacing: ".03em", color: "var(--text-dim)", display: "block", marginBottom: 6 }}>SENIOR PROJECT MANAGER</span>
                   <a href="tel:+923302476709" className="contact-phone-link" style={{ fontSize: ".96rem" }}>+92 330 247 6709</a>
                 </div>
@@ -138,11 +149,11 @@ export default function Contact() {
       <section style={{ padding: "0 0 84px" }}>
         <div className="map-frame reveal" data-anim>
           <iframe
-            src="https://www.google.com/maps?q=PECHS,Karachi,Pakistan&z=15&output=embed"
+            src="https://www.google.com/maps?q=Society+Flats,+Kashmir+Road,+Karachi,+Pakistan&z=18&output=embed"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
             allowFullScreen
-            title="SAFSS Tech location map — PECHS, Karachi, Pakistan"
+            title="SAFSS Tech location map — Society Apartments Building, Off Kashmir Road, PECHS Block 2, Karachi, Pakistan"
           ></iframe>
         </div>
       </section>
