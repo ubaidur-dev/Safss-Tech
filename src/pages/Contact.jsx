@@ -33,16 +33,6 @@ export default function Contact() {
         </div>
       </section>
 
-      <div className="strip">
-        <div className="marquee">
-          <div className="marquee-track logo-marquee-track">
-            {BRAND_LOGOS.concat(BRAND_LOGOS).map((b, i) => (
-              <img key={`${b.slug}-${i}`} src={`/img/brands/${b.slug}.${b.svg ? "svg" : "png"}`} alt={`${b.name} logo`} loading="lazy" />
-            ))}
-          </div>
-        </div>
-      </div>
-
       <section>
         <div className="container contact-grid">
           <div className="reveal-left" data-anim>
@@ -77,7 +67,7 @@ export default function Contact() {
                   <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 13L9 17L19 7" /></svg>
                   Thanks! Your message is ready. We'll reply shortly, or reach us directly on WhatsApp.
                 </div>
-                <p className="form-note">This form doesn't send automatically from this preview. For an immediate response, use WhatsApp, call, or email us directly.</p>
+                <p className="form-note">For an immediate response, call us, message us on WhatsApp, or email us directly.</p>
               </form>
             </div>
           </div>
@@ -157,6 +147,16 @@ export default function Contact() {
           ></iframe>
         </div>
       </section>
+
+      <div className="strip strip-gap">
+        <div className="marquee marquee-light">
+          <div className="marquee-track logo-marquee-track">
+            {BRAND_LOGOS.concat(BRAND_LOGOS).map((b, i) => (
+              <img key={`${b.slug}-${i}`} src={`/img/brands/${b.slug}.${b.svg ? "svg" : "png"}`} alt={`${b.name} logo`} loading="lazy" />
+            ))}
+          </div>
+        </div>
+      </div>
 
       <CtaBand variant="contact" />
     </>
