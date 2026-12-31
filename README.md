@@ -45,4 +45,4 @@ npm run lint       # run Oxlint
 
 ## Status
 
-Live marketing and services site for SAFSS Tech, deployed on Vercel.
+Freelance project for SAFSS Tech, currently in progress.
